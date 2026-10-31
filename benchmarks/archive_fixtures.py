@@ -11,6 +11,8 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 
 
+import utils.transport
+import utils.session
 @dataclass(frozen=True)
 class SyntheticScope:
     tenant_id: str
